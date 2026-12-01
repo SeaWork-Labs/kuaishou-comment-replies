@@ -1,0 +1,47 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "photo_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "",
+      "descriptionEn": "",
+      "example": "3xgarycnydawq3g",
+      "schema": {
+        "type": "string",
+        "title": "作品ID/Photo ID"
+      }
+    },
+    {
+      "name": "pcursor",
+      "in": "query",
+      "required": false,
+      "type": "string",
+      "descriptionZh": "",
+      "descriptionEn": "",
+      "example": "909377053156",
+      "schema": {
+        "type": "string",
+        "title": "评论游标/Comment cursor",
+        "default": ""
+      }
+    },
+    {
+      "name": "root_comment_id",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "",
+      "descriptionEn": "",
+      "example": "908850553827",
+      "schema": {
+        "type": "string",
+        "title": "根评论ID/Root comment ID"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
